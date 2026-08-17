@@ -1,2 +1,4 @@
 # Gowest
-Small terminal project that simulates an application transporting people using basic OS concepts... This is a mini project from my university studies of Operating Systems
+Consists of two tools.
+The first is gowest that lets the user add/remove/edit people's data (stored in a file).
+The second is gowestfutar that simulates the transportation of previously added people by two "vehicles" using concurrency.
